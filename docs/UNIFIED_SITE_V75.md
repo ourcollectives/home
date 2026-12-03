@@ -1,0 +1,8 @@
+# v7.5 — unified homepage and pricing
+
+- Both primary pages share `site-shell.css`, `site-shell.js`, identical responsive header markup, and the same solid dark design tokens. Old headers are hidden; the pricing tools are a local non-sticky strip.
+- Homepage pricing and division cards route to `/pricing.html` (including goal-specific query parameters); inquiry selection returns to `/index.html#contact`. Currency is stored for the browser session. Quote transfer retains service IDs, not browser-calculated prices.
+- `The_Collectives_UX_v7_5_Unified_Preview.html` embeds the full homepage and pricing documents (and service/legal pages) in a local viewer. Its navigation bridge transfers currency and selected service IDs between documents. It is not the deployable entrypoint; use `site/` + `functions/` for hosting.
+- Build: `python scripts/build_frontend.py` followed by `python scripts/build_unified_preview.py`. Tests: `node --test tests/*.test.mjs`.
+- 32 automated tests passed. Chromium loaded-page tests exercised the single-file preview at 320, 390, 768 and 1440 pixels: homepage, shared menu, pricing, currency carryover, guided Growth quote, and inquiry transfer. Normal-motion check exercised cinematic header navigation and a Code-specific link. No page errors in those checks. Direct file and HTTP navigation were blocked by this environment's browser policy; live staging routes and real inquiry delivery still require verification.
+- No catalogue prices changed; generated portfolio images remain illustrative. Existing legal, artwork rights and live backend prerequisites remain unchanged.

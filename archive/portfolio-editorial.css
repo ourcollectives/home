@@ -1,0 +1,57 @@
+/* The Collectives — editorial work showcase v4 */
+#tc-ux-work{background:radial-gradient(ellipse 100% 65% at 50% 20%,rgba(11,29,43,.28),transparent 68%),#070b12}
+#tc-ux-work .tc-ux-shell{max-width:1320px}
+#tc-ux-work .tc-ux-head{margin-bottom:clamp(26px,4vw,48px)}
+#tc-ux-work .tc-ux-head h2{max-width:840px}
+#tc-ux-work .tc-ux-work-grid.tc-portfolio-editorial-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.1vw,28px);align-items:stretch}
+#tc-ux-work .tc-portfolio-card{--portfolio-accent:#80bfff;position:relative;min-width:0;border:1px solid rgba(177,204,223,.18);border-radius:20px;background:#0d141f;overflow:hidden;box-shadow:none;transition:border-color .3s ease,background-color .3s ease,transform .35s ease}
+#tc-ux-work .tc-portfolio-card:hover{border-color:color-mix(in srgb,var(--portfolio-accent) 55%,transparent);background:#101925;box-shadow:0 18px 44px rgba(0,0,0,.22);transform:translateY(-3px)}
+#tc-ux-work .tc-portfolio-card--travel{--portfolio-accent:#6fb7e8}
+#tc-ux-work .tc-portfolio-card--food{--portfolio-accent:#e6c58d}
+#tc-ux-work .tc-portfolio-card--connect{--portfolio-accent:#71d8be;grid-column:1 / -1;display:grid;grid-template-columns:42% 58%;min-height:360px}
+#tc-ux-work .tc-portfolio-card .tc-ux-project-art{position:relative;display:block;aspect-ratio:16/9;height:auto;max-height:none;overflow:hidden;background:#091522;padding:0}
+#tc-ux-work .tc-portfolio-card--food .tc-ux-project-art{background:#e8dfc9}
+#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-art{aspect-ratio:auto;height:100%;min-height:340px;grid-column:2;grid-row:1;background:#0a1920;border-left:1px solid rgba(255,255,255,.07)}
+#tc-ux-work .tc-portfolio-card .tc-ux-project-art::after{position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(to top,rgba(3,8,15,.34),transparent);pointer-events:none}
+#tc-ux-work .tc-portfolio-card .tc-ux-project-img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;transform:translate3d(0,var(--tc-art-parallax,0px),0) scale(1.045);transition:filter .45s ease,transform .16s linear;filter:saturate(.96)}
+#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-img{object-position:38% center}
+#tc-ux-work .tc-portfolio-card:hover .tc-ux-project-img{filter:saturate(1.09) contrast(1.02)}
+#tc-ux-work .tc-portfolio-media-link{position:absolute;inset:0;z-index:3;display:flex;justify-content:flex-end;align-items:flex-end;text-decoration:none;color:#fff;padding:17px}
+#tc-ux-work .tc-portfolio-media-action{width:42px;height:42px;display:grid;place-items:center;border-radius:100%;background:rgba(248,250,253,.94);color:#111721;font-size:21px;box-shadow:0 10px 25px #0005;transition:transform .25s ease,background-color .25s ease}
+#tc-ux-work .tc-portfolio-card:hover .tc-portfolio-media-action,#tc-ux-work .tc-portfolio-media-link:focus-visible .tc-portfolio-media-action{transform:translate(2px,-2px);background:white}
+#tc-ux-work .tc-portfolio-media-link:focus-visible{outline:3px solid #9debd7;outline-offset:-6px;border-radius:12px}
+#tc-ux-work .tc-portfolio-card .tc-ux-project-body{padding:clamp(22px,2.5vw,36px);display:flex;flex-direction:column;flex:1;gap:0;min-width:0}
+#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-body{grid-column:1;grid-row:1;justify-content:center;padding:clamp(28px,4vw,55px)}
+#tc-ux-work .tc-portfolio-topline{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}
+#tc-ux-work .tc-portfolio-kicker{font-size:10px;font-weight:750;letter-spacing:.18em;text-transform:uppercase;color:var(--portfolio-accent);line-height:1.5}
+#tc-ux-work .tc-portfolio-number{font-size:11px;letter-spacing:.12em;color:#8292a4}
+#tc-ux-work .tc-portfolio-card h3{font-size:clamp(25px,3vw,39px);font-weight:630;letter-spacing:-.055em;line-height:1.13;color:#f6f8fb;margin:0 0 12px}
+#tc-ux-work .tc-portfolio-card .tc-portfolio-desc{font-size:clamp(13px,1.15vw,15px);line-height:1.7;color:#afbdcc;max-width:570px;margin:0;min-height:auto!important;flex:none}
+#tc-ux-work .tc-portfolio-tags{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 26px}
+#tc-ux-work .tc-portfolio-tags span{font-size:11px;line-height:1.35;letter-spacing:.012em;padding:8px 11px;border:1px solid rgba(173,204,221,.2);border-radius:999px;color:#cad5df;background:rgba(255,255,255,.025)}
+#tc-ux-work .tc-portfolio-card .tc-portfolio-cta{margin-top:auto;padding:0 0 4px;align-self:flex-start;display:inline-flex;align-items:center;gap:13px;font-size:13px;line-height:1.5;font-weight:700;color:#eef7ff;text-decoration:none;border-bottom:1px solid rgba(239,248,254,.5);transition:border-color .2s ease,color .2s ease,gap .2s ease}
+#tc-ux-work .tc-portfolio-card .tc-portfolio-cta:hover{color:var(--portfolio-accent);border-color:var(--portfolio-accent);gap:18px}
+#tc-ux-work .tc-portfolio-card .tc-portfolio-cta:focus-visible,#tc-ux-work .tc-portfolio-inline-button:focus-visible{outline:2px solid #9debd7;outline-offset:5px}
+#tc-ux-work .tc-portfolio-card .tc-portfolio-status{display:inline-flex;align-items:center;gap:7px;font-size:11px;color:#96b2af}
+#tc-ux-work .tc-portfolio-card .tc-portfolio-status::before{content:"";display:block;width:6px;height:6px;border-radius:50%;background:var(--portfolio-accent)}
+#tc-ux-work .tc-portfolio-divider{height:1px;background:linear-gradient(90deg,rgba(255,255,255,.15),transparent);margin-bottom:21px}
+#tc-ux-work .tc-ux-work-disclosure{color:#899aad;font-size:12px;max-width:none;margin-top:22px;line-height:1.7}
+#tc-ux-work .tc-portfolio-card--connect .tc-portfolio-tags{margin:20px 0 27px}
+@media(max-width:900px){#tc-ux-work .tc-portfolio-card--connect{grid-template-columns:48% 52%}#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-body{padding:27px}#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-art{min-height:320px}}
+@media(max-width:700px){#tc-ux-work .tc-ux-work-grid.tc-portfolio-editorial-grid{grid-template-columns:1fr;gap:18px}#tc-ux-work .tc-portfolio-card--connect{grid-column:auto;display:flex;flex-direction:column}#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-art{order:0;aspect-ratio:16/9;min-height:0;height:auto;border-left:0}#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-body{order:1;padding:24px}#tc-ux-work .tc-portfolio-card .tc-ux-project-body{padding:24px}#tc-ux-work .tc-portfolio-card h3{font-size:28px}#tc-ux-work .tc-portfolio-tags{margin:19px 0 23px}}
+@media(max-width:380px){#tc-ux-work .tc-portfolio-tags span{font-size:10px;padding:7px 9px}#tc-ux-work .tc-portfolio-card .tc-ux-project-body{padding:20px}}
+@media(prefers-reduced-motion:reduce){#tc-ux-work .tc-portfolio-card,#tc-ux-work .tc-portfolio-card .tc-ux-project-img,#tc-ux-work .tc-portfolio-media-action{transition:none!important;transform:none!important}}
+#tc-ux-work .tc-portfolio-card .tc-portfolio-cta::after{content:none}
+
+/* Realistic custom editorial portfolio mockups — imagery refresh */
+#tc-ux-work .tc-portfolio-card .tc-ux-project-img{transform:translate3d(0,var(--tc-art-parallax,0px),0) scale(1.015);filter:saturate(1.025) contrast(1.015)}
+#tc-ux-work .tc-portfolio-card:hover .tc-ux-project-img{filter:saturate(1.065) contrast(1.025)}
+#tc-ux-work .tc-portfolio-card--travel .tc-ux-project-art,#tc-ux-work .tc-portfolio-card--food .tc-ux-project-art{aspect-ratio:1.60}
+#tc-ux-work .tc-portfolio-card--connect{min-height:425px;grid-template-columns:44% 56%}
+#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-art{min-height:425px}
+#tc-ux-work .tc-portfolio-card .tc-ux-project-art::after{background:linear-gradient(to top,rgba(3,8,15,.15),transparent 40%)}
+#tc-ux-work .tc-portfolio-card--travel .tc-ux-project-img{object-position:center 47%}
+#tc-ux-work .tc-portfolio-card--food .tc-ux-project-img{object-position:center 44%}
+#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-img{object-position:center 45%}
+@media(max-width:900px){#tc-ux-work .tc-portfolio-card--connect{grid-template-columns:44% 56%;min-height:365px}#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-art{min-height:365px}}
+@media(max-width:700px){#tc-ux-work .tc-portfolio-card--travel .tc-ux-project-art,#tc-ux-work .tc-portfolio-card--food .tc-ux-project-art,#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-art{aspect-ratio:1.60;min-height:0}#tc-ux-work .tc-portfolio-card--connect{min-height:0}}

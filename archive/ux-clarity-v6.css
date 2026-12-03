@@ -1,0 +1,171 @@
+/* The Collectives — responsive portfolio and client-friendly pricing, v6.
+   Deliberately additive: no changes to the pricing source of truth. */
+:root{--tc-job-blue:#62aeff;--tc-code-green:#69e5b5;--tc-creative-yellow:#ffd36b}
+
+/* 01 — Portfolio: never leave an orphaned half-width Connect feature. */
+#tc-ux-work .tc-ux-shell{width:min(1320px,calc(100% - clamp(28px,5vw,72px)))}
+#tc-ux-work .tc-ux-work-grid.tc-portfolio-editorial-grid{
+  width:100%;max-width:100%;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(14px,2vw,28px);justify-items:stretch;align-items:stretch;
+}
+#tc-ux-work .tc-portfolio-card{width:100%;max-width:none;min-width:0;box-sizing:border-box}
+#tc-ux-work .tc-portfolio-card--connect{
+  grid-column:1 / -1 !important;width:100%;max-width:none;
+  grid-template-columns:minmax(0,42fr) minmax(0,58fr);min-height:400px;
+}
+#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-body,
+#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-art{min-width:0;max-width:100%}
+#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-art{min-height:400px}
+#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-img{object-position:50% 50%;transform:none;filter:saturate(1.02)}
+#tc-ux-work .tc-portfolio-card--connect:hover .tc-ux-project-img{transform:scale(1.015)}
+#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-body{padding:clamp(24px,3.3vw,46px)}
+#tc-ux-work .tc-portfolio-card .tc-portfolio-desc{overflow-wrap:anywhere}
+#tc-ux-work .tc-portfolio-tags{gap:7px}
+#tc-ux-work{scroll-margin-top:105px}
+@media(max-width:1050px){
+ #tc-ux-work .tc-portfolio-card--connect{display:flex;flex-direction:column;min-height:0;grid-column:1/-1!important}
+ #tc-ux-work .tc-portfolio-card--connect .tc-ux-project-art{
+   order:0;grid-column:auto;grid-row:auto;min-height:0;height:auto;aspect-ratio:16/8.4;border-left:0;
+ }
+ #tc-ux-work .tc-portfolio-card--connect .tc-ux-project-body{
+   order:1;grid-column:auto;grid-row:auto;justify-content:flex-start;padding:clamp(22px,3vw,32px)
+ }
+ #tc-ux-work .tc-portfolio-card--connect .tc-portfolio-tags{margin:15px 0 18px}
+}
+@media(max-width:720px){
+ #tc-ux-work .tc-ux-work-grid.tc-portfolio-editorial-grid{grid-template-columns:minmax(0,1fr)}
+ #tc-ux-work .tc-portfolio-card--connect{grid-column:1/-1!important}
+ #tc-ux-work .tc-portfolio-card--connect .tc-ux-project-art{aspect-ratio:16/9}
+ #tc-ux-work .tc-portfolio-card .tc-ux-project-body{padding:clamp(18px,5vw,26px)}
+ #tc-ux-work .tc-portfolio-tags span{white-space:normal}
+ #tc-ux-work .tc-portfolio-media-action{width:40px;height:40px}
+}
+@media(max-width:390px){
+ #tc-ux-work .tc-portfolio-card h3{font-size:clamp(24px,7vw,28px)}
+ #tc-ux-work .tc-portfolio-tags{gap:6px}
+ #tc-ux-work .tc-portfolio-tags span{font-size:10px;padding:7px 8px}
+}
+
+/* 02 — Plan comparison: 3 equal cards when wide, otherwise a single tidy stack.
+   Never a 2+1 orphan and never a card narrower than its copy. */
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch;
+}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan{
+  display:flex;flex-direction:column;gap:0;min-height:200px;padding:20px;
+  border:1px solid #ffffff30;border-radius:18px;text-align:left;background:#0d1c2b;
+  box-shadow:none;transition:border-color .2s,background .2s,transform .2s;
+}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan:hover{transform:translateY(-2px);background:#152738}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan.is-selected{border:2px solid var(--ux-accent,#87e1c4);background:#142c37}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan-head{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan-name{font-size:clamp(18px,1.5vw,24px);line-height:1.17;letter-spacing:-.035em;font-weight:720;color:#f3f8fc;overflow-wrap:anywhere}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan-amount{font-size:clamp(17px,1.7vw,24px);font-weight:760;line-height:1.15;white-space:normal;color:#f4f9ff;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan-purpose{font-size:13px;color:#a7bfd1;line-height:1.55;margin:15px 0 12px;max-width:46ch}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan-highlights{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 17px}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan-highlights span{font-size:10px;color:#b7cbd8;border:1px solid #ffffff20;background:#ffffff06;border-radius:100px;padding:6px 9px;line-height:1.2}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan-action{display:flex;align-items:center;gap:8px;color:var(--ux-accent,#a7f7d9);font-size:12px;font-weight:730;letter-spacing:.01em;margin-top:auto;padding-top:8px}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan-action::before{content:'◯';font-size:15px}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan.is-selected .tc-ux-plan-action::before{content:'✓'}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan.tc-ux-creative{--ux-accent:var(--tc-creative-yellow)}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan.tc-ux-code{--ux-accent:var(--tc-code-green)}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan.tc-ux-job{--ux-accent:var(--tc-job-blue)}
+#tc-pricing-layer #tc-ux-wizard .tc-ux-plan.tc-ux-all{--ux-accent:#a4d8e6}
+@media(max-width:1250px){
+ #tc-pricing-layer #tc-ux-wizard .tc-ux-plan-grid{grid-template-columns:1fr;gap:11px}
+ #tc-pricing-layer #tc-ux-wizard .tc-ux-plan{min-height:0;padding:19px 21px}
+ #tc-pricing-layer #tc-ux-wizard .tc-ux-plan-head{flex-direction:row;justify-content:space-between;align-items:center;gap:15px}
+ #tc-pricing-layer #tc-ux-wizard .tc-ux-plan-purpose{margin:10px 0 10px}
+ #tc-pricing-layer #tc-ux-wizard .tc-ux-plan-highlights{margin-bottom:6px}
+}
+@media(max-width:540px){
+ #tc-pricing-layer #tc-ux-wizard .tc-ux-plan{padding:17px}
+ #tc-pricing-layer #tc-ux-wizard .tc-ux-plan-head{align-items:flex-start;flex-direction:column;gap:5px}
+ #tc-pricing-layer #tc-ux-wizard .tc-ux-plan-name{font-size:21px}
+}
+
+/* Public package cards: don't leave Enterprise alone in row two. */
+@media(min-width:821px){#tc-pricing-layer #tc-bundles .tc-grid3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1000px){#tc-pricing-layer #tc-bundles .tc-grid3{grid-template-columns:minmax(0,1fr)}}
+#tc-pricing-layer #tc-bundles .tc-card{width:100%;min-width:0}
+
+/* 03 — Detailed estimator: a deliberate, two-group workflow. */
+#tc-pricing-layer #tc-builder .tc-builder-pane{min-width:0}
+#tc-pricing-layer #tc-builder .tc-builder-pane>h3{font-size:clamp(22px,2.2vw,29px);letter-spacing:-.04em}
+#tc-pricing-layer #tc-builder .tc-builder-pane>p{font-size:13px;line-height:1.6;color:#acbed0;max-width:66ch}
+#tc-pricing-layer #tc-builder .tc-form-grid{display:block!important}
+#tc-pricing-layer #tc-builder .tc-custom-group{margin:26px 0 0}
+#tc-pricing-layer #tc-builder .tc-custom-group-head{margin:0 0 14px;display:flex;gap:13px;align-items:baseline;justify-content:space-between;border-bottom:1px solid #ffffff24;padding-bottom:13px}
+#tc-pricing-layer #tc-builder .tc-custom-group-head h4{font-size:15px;font-weight:760;line-height:1.3;color:#e9f1fc;letter-spacing:-.02em}
+#tc-pricing-layer #tc-builder .tc-custom-group-head p{font-size:11px;color:#91a8ba;line-height:1.5;max-width:40ch;text-align:right}
+#tc-pricing-layer #tc-builder .tc-custom-group-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:13px}
+#tc-pricing-layer #tc-builder .tc-custom-group .tc-field{
+  min-width:0;margin:0;padding:14px;background:linear-gradient(140deg,#0e1c2c,#0b1725);
+  border:1px solid #ffffff21;border-radius:16px;display:flex;flex-direction:column;gap:8px;
+}
+#tc-pricing-layer #tc-builder .tc-field>label{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:0 0 2px;font-size:13px!important;font-weight:710;color:#e1ebf7;line-height:1.3}
+#tc-pricing-layer #tc-builder .tc-label-division{font-size:9px;font-weight:850;letter-spacing:.08em;padding:4px 7px;border-radius:6px;border:1px solid currentColor}
+#tc-pricing-layer #tc-builder .tc-field[data-incl-division="job"] .tc-label-division{color:var(--tc-job-blue)}
+#tc-pricing-layer #tc-builder .tc-field[data-incl-division="code"] .tc-label-division{color:var(--tc-code-green)}
+#tc-pricing-layer #tc-builder .tc-field[data-incl-division="creative"] .tc-label-division{color:var(--tc-creative-yellow)}
+#tc-pricing-layer #tc-builder .tc-field .tc-choice-trigger{margin:0!important;min-height:86px;padding:13px!important;border-radius:12px;background:#102237;border:1px solid #ffffff32;gap:11px;align-items:center}
+#tc-pricing-layer #tc-builder .tc-field .tc-choice-trigger .tc-choice-content{min-width:0;flex:1}
+#tc-pricing-layer #tc-builder .tc-field .tc-choice-title{font-size:14px;line-height:1.27}
+#tc-pricing-layer #tc-builder .tc-field .tc-choice-sub{font-size:11px;line-height:1.48;margin-top:4px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#tc-pricing-layer #tc-builder .tc-field .tc-choice-rate{font-size:12px;white-space:normal;text-align:right}
+#tc-pricing-layer #tc-builder .tc-field .tc-choice-right{max-width:42%}
+#tc-pricing-layer #tc-builder .tc-field .tc-choice-peek{display:none!important}
+#tc-pricing-layer #tc-builder .tc-scope-details{margin:1px 0 0;border-top:1px solid #ffffff16;padding-top:9px}
+#tc-pricing-layer #tc-builder .tc-scope-details[hidden]{display:none!important}
+#tc-pricing-layer #tc-builder .tc-scope-details>summary{cursor:pointer;color:#bdd6e8;font-size:11px;font-weight:700;display:list-item;list-style:none;padding:4px 2px;min-height:28px;outline-offset:3px}
+#tc-pricing-layer #tc-builder .tc-scope-details>summary::after{content:' ▾';color:#8caabd}
+#tc-pricing-layer #tc-builder .tc-scope-details[open]>summary::after{content:' ▴'}
+#tc-pricing-layer #tc-builder .tc-scope-details>summary::-webkit-details-marker{display:none}
+#tc-pricing-layer #tc-builder .tc-scope-content{color:#bed0de;font-size:12px;line-height:1.6;padding:7px 2px 2px}
+#tc-pricing-layer #tc-builder .tc-scope-content ul{padding:0 0 0 16px;margin:0 0 8px!important}
+#tc-pricing-layer #tc-builder .tc-scope-content li{margin:0 0 6px}
+#tc-pricing-layer #tc-builder .tc-scope-note{font-size:11px;color:#8eaaaf}
+#tc-pricing-layer #tc-builder .tc-field[data-incl-division="job"]{--tc-scope-color:var(--tc-job-blue)}
+#tc-pricing-layer #tc-builder .tc-field[data-incl-division="creative"]{--tc-scope-color:var(--tc-creative-yellow)}
+#tc-pricing-layer #tc-builder .tc-field[data-incl-division="code"]{--tc-scope-color:var(--tc-code-green)}
+#tc-pricing-layer #tc-builder .tc-field:focus-within{border-color:var(--tc-scope-color,#b5e7dd)}
+#tc-pricing-layer[data-tc-active-division="creative"] .tc-incl-choice.is-selected{border-color:var(--tc-creative-yellow)!important;box-shadow:0 0 0 1px #ffd36b50!important}
+#tc-pricing-layer[data-tc-active-division="code"] .tc-incl-choice.is-selected{border-color:var(--tc-code-green)!important;box-shadow:0 0 0 1px #69e5b550!important}
+#tc-pricing-layer[data-tc-active-division="job"] .tc-incl-choice.is-selected{border-color:var(--tc-job-blue)!important;box-shadow:0 0 0 1px #62aeff50!important}
+#tc-pricing-layer #tc-builder .tc-build-notes{margin-top:20px!important;line-height:1.55;font-size:12px}
+@media(max-width:980px){#tc-pricing-layer #tc-builder .tc-custom-group-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:660px){
+ #tc-pricing-layer #tc-builder .tc-custom-group{margin-top:22px}
+ #tc-pricing-layer #tc-builder .tc-custom-group-head{display:block}
+ #tc-pricing-layer #tc-builder .tc-custom-group-head p{margin-top:5px;text-align:left}
+ #tc-pricing-layer #tc-builder .tc-field .tc-choice-trigger{min-height:80px}
+}
+@media(prefers-reduced-motion:reduce){#tc-ux-work .tc-portfolio-card--connect .tc-ux-project-img,#tc-pricing-layer .tc-ux-plan{transform:none!important;transition:none!important}}
+/* Price modal must be above the cinematic fixed story, even when opened at page top. */
+#tc-pricing-layer.tc-visible{z-index:2147483300!important;isolation:isolate}
+body.tc-pricing-open #tc-story{visibility:hidden!important;pointer-events:none!important}
+
+/* Total-first estimate summary; advanced breakdown stays available on demand. */
+#tc-pricing-layer #tc-builder .tc-estimate .tc-estimate-head{margin-bottom:16px}
+#tc-pricing-layer #tc-builder .tc-estimate .tc-estimate-total{margin:5px 0 13px;border:1px solid #ffffff23;border-radius:16px;background:linear-gradient(125deg,#102b3b,#0f2435);padding:22px}
+#tc-pricing-layer #tc-builder .tc-estimate .tc-estimate-total .tc-price{font-size:clamp(32px,3vw,43px)}
+#tc-pricing-layer #tc-builder .tc-estimate>#tc-onetime-total{font-size:17px}
+#tc-pricing-layer #tc-builder .tc-estimate>.tc-estimate-line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 5px!important;margin:0!important;border-bottom:1px solid #ffffff25}
+#tc-pricing-layer #tc-builder .tc-estimate-breakdown{margin:14px 0 21px;border:1px solid #ffffff26;border-radius:13px;background:#ffffff05}
+#tc-pricing-layer #tc-builder .tc-estimate-breakdown>summary{cursor:pointer;padding:14px 16px;font-size:12px;font-weight:740;color:#c6dce9;list-style:none}
+#tc-pricing-layer #tc-builder .tc-estimate-breakdown>summary::-webkit-details-marker{display:none}
+#tc-pricing-layer #tc-builder .tc-estimate-breakdown>summary::after{content:' +';float:right;color:#9bcfd5;font-size:17px;line-height:1}
+#tc-pricing-layer #tc-builder .tc-estimate-breakdown[open]>summary::after{content:' −'}
+#tc-pricing-layer #tc-builder .tc-estimate-breakdown-list{border-top:1px solid #ffffff22;padding:5px 15px 10px}
+#tc-pricing-layer #tc-builder .tc-estimate-breakdown .tc-estimate-line{font-size:12px;padding:11px 0;margin:0}
+#tc-pricing-layer #tc-builder .tc-estimate .tc-btn{width:100%;margin:7px 0 0}
+/* Tablet navigation: move contextual pill away from the brand/header. */
+@media(min-width:681px) and (max-width:1100px){
+ .tc-ux-context{left:50%!important;right:auto!important;top:auto!important;
+   bottom:calc(10px + env(safe-area-inset-bottom))!important;width:min(660px,calc(100% - 28px))!important;
+   transform:translate(-50%,18px)!important}
+ .tc-ux-context.tc-ux-context-visible{transform:translate(-50%,0)!important}
+ .tc-ux-context .tc-ux-current{display:none}
+ .tc-ux-context .tc-ux-context-inner{padding:6px;min-height:56px;justify-content:space-around}
+ .tc-ux-context a,.tc-ux-context button{flex:1;text-align:center;padding:11px 6px}
+}

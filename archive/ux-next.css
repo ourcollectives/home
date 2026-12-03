@@ -1,0 +1,146 @@
+/* The Collectives — UX v2, additive. Job blue / Code green / Creative yellow. */
+:root{--ux-blue:#4b94ff;--ux-green:#31d7b0;--ux-yellow:#ffd05a;--ux-ink:#eaf0fb;--ux-muted:#a9b5c8}
+.tc-ux-shell{width:min(1250px,calc(100% - 72px));margin-inline:auto}
+.tc-ux-overline,.tc-ux-index{color:#9aaac0;font-size:11px;font-weight:750;letter-spacing:.17em;text-transform:uppercase}
+.tc-ux-head{display:grid;grid-template-columns:1.2fr .8fr;align-items:end;gap:48px;margin:18px 0 36px}
+.tc-ux-head h2{color:#f4f7fb;font-weight:460;letter-spacing:-.065em;font-size:clamp(38px,4.4vw,72px);line-height:1.04;margin:0;max-width:780px}
+.tc-ux-head h2 em{font-style:normal;color:#8c9aaa}
+.tc-ux-head p{color:#a9b5c9;font-size:16px;line-height:1.7;margin:0;max-width:415px}
+.tc-ux-goals,.tc-ux-work,.tc-ux-trust{position:relative;background:#070c14;color:#eaf0fb;padding:clamp(70px,9vw,145px) 0;isolation:isolate;overflow:hidden;border-top:1px solid #ffffff18}
+.tc-ux-goals:before,.tc-ux-work:before,.tc-ux-trust:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 36% 45% at 85% 12%,#245fa012,transparent 75%)}
+.tc-ux-goals .tc-ux-overline span{color:#54cbaa}
+.tc-ux-goal-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.tc-ux-goal{all:unset;box-sizing:border-box;position:relative;min-width:0;min-height:275px;border:1px solid #ffffff22;border-radius:20px;background:#0d1622;display:flex;flex-direction:column;padding:26px;gap:16px;cursor:pointer;transition:border-color .2s,background .25s,transform .25s;outline-offset:5px}
+.tc-ux-goal:hover,.tc-ux-goal:focus-visible{transform:translateY(-4px);border-color:var(--ux-accent);background:linear-gradient(140deg,var(--ux-wash),#0d1622 82%)}
+.tc-ux-goal:focus-visible{outline:2px solid var(--ux-accent)}
+.tc-ux-job{--ux-accent:var(--ux-blue);--ux-wash:#19396490}.tc-ux-code{--ux-accent:var(--ux-green);--ux-wash:#15514255}.tc-ux-creative{--ux-accent:var(--ux-yellow);--ux-wash:#51421a60}.tc-ux-all{--ux-accent:#dbe9fc;--ux-wash:#293e5355}
+.tc-ux-goal .tc-ux-index{color:var(--ux-accent);font-size:10px;min-height:30px}
+.tc-ux-goal strong{display:block;font-size:clamp(23px,2vw,31px);letter-spacing:-.052em;line-height:1.12;font-weight:600;color:#f6f9ff}
+.tc-ux-goal-desc{color:#acb9ca;font-size:13px;line-height:1.55;flex:1}
+.tc-ux-goal-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#dce8f7;border-top:1px solid #ffffff22;padding-top:15px;font-size:12px;font-weight:700}
+.tc-ux-goal-foot>span:last-child{font-size:20px;color:var(--ux-accent)}
+.tc-ux-goals-note,.tc-ux-work-disclosure{margin:21px 0 0;color:#8494aa;font-size:12px;line-height:1.6}
+.tc-ux-work{background:#060b12}.tc-ux-work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tc-ux-project{min-width:0;background:#101824;border:1px solid #ffffff20;border-radius:20px;overflow:hidden;transition:transform .23s,border-color .2s}
+.tc-ux-project:hover{transform:translateY(-4px);border-color:#ffffff55}
+.tc-ux-project-art{height:225px;display:flex;align-items:center;justify-content:center;padding:26px;position:relative;overflow:hidden}
+.tc-ux-art-travel{background:linear-gradient(150deg,#0e2441 10%,#182737 70%,#18221e)}.tc-ux-art-food{background:linear-gradient(145deg,#26221a,#443625 55%,#1d291d)}.tc-ux-art-connect{background:linear-gradient(145deg,#141d35,#101a29 55%,#10342b)}
+.tc-ux-project-art:before{content:"";position:absolute;width:270px;height:270px;border:1px solid #ffffff28;border-radius:50%;left:-60px;top:-100px;box-shadow:0 0 0 55px #ffffff05,0 0 0 130px #ffffff03}
+.tc-ux-project-device{width:85%;height:84%;border-radius:13px;border:1px solid #ffffff55;box-shadow:0 24px 30px #0007;position:relative;z-index:1;background:linear-gradient(160deg,#0d1824dd,#1b3540bf);padding:20px;display:flex;flex-direction:column;transform:perspective(600px) rotateY(-8deg) rotateX(3deg)}
+.tc-ux-art-food .tc-ux-project-device{background:linear-gradient(160deg,#233325ed,#4e3628ee)}.tc-ux-art-connect .tc-ux-project-device{background:linear-gradient(160deg,#11192bed,#153637dc)}
+.tc-ux-browserbar{display:flex;gap:4px;position:absolute;top:9px;left:12px}.tc-ux-browserbar i{width:4px;height:4px;background:#ffffff70;border-radius:50%}
+.tc-ux-device-title{font-size:clamp(19px,2vw,30px);font-weight:650;letter-spacing:-.05em;color:#f5f9ff;margin-top:18px}.tc-ux-device-rule{background:#ffffff55;width:50%;height:2px;margin:16px 0 10px}.tc-ux-device-line{width:90%;height:7px;border-radius:2px;background:#ffffff24;margin:3px 0}.tc-ux-device-line.short{width:65%}.tc-ux-device-pill{width:84px;height:19px;background:#ffffffba;border-radius:20px;margin-top:auto}
+.tc-ux-project-body{padding:25px}.tc-ux-project-body h3{font-size:26px;letter-spacing:-.04em;color:#f6f8fc;margin:12px 0}.tc-ux-project-body p{font-size:14px;color:#aebdd0;line-height:1.7;min-height:75px}.tc-ux-project-body a{font-size:13px;font-weight:700;color:#e6f4ff;text-decoration:none;display:inline-flex;gap:12px;margin-top:24px;padding:7px 0;border-bottom:1px solid #ffffff60}.tc-ux-project-body a:hover,.tc-ux-project-body a:focus-visible{color:#80d9fc;border-bottom-color:#80d9fc}
+.tc-ux-trust{background:#0a111b}.tc-ux-trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tc-ux-trust-grid>div{padding:25px;border-top:1px solid #ffffff42;display:flex;flex-direction:column;gap:14px}.tc-ux-trust-grid b{color:#75c9db;font-size:12px;letter-spacing:.1em}.tc-ux-trust-grid strong{font-size:20px;color:#e9f5ff;letter-spacing:-.02em}.tc-ux-trust-grid span{font-size:13px;color:#a5b4c6;line-height:1.7}
+.tc-ux-trust-foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;border-top:1px solid #ffffff22;padding-top:27px;margin-top:18px;color:#97a9bb;font-size:13px}
+.tc-ux-trust-foot a{color:#f3f7ff;text-decoration:none;border-bottom:1px solid #95ffe07c;padding-bottom:4px}
+/* scroll-stage controls: keep the cinematic scene accessible, but never mandatory */
+#tc-ux-intro-tools{display:flex;align-items:center;gap:16px}
+#tc-story .tc-ux-skip{border:1px solid #ffffff70;border-radius:100px;padding:11px 17px;font-size:12px;font-weight:750;white-space:nowrap;color:#fbfdff;background:#111c31bb;backdrop-filter:blur(12px);text-decoration:none;transition:background .2s}
+#tc-story .tc-ux-skip:hover,#tc-story .tc-ux-skip:focus-visible{background:#f5f7ff;color:#0b1626}
+#tc-story .tc-ux-remember{display:flex;align-items:center;gap:6px;font-size:11px;color:#b3c0d5;cursor:pointer;white-space:nowrap}
+#tc-story .tc-ux-remember input{width:14px;height:14px;accent-color:#69c7ae}
+#tc-story.tc-ux-intro-bypassed{height:0!important;min-height:0!important;overflow:hidden!important}
+#tc-story.tc-ux-intro-bypassed .tc-story-stage{display:none!important}
+.tc-ux-replay{position:absolute;right:20px;top:100%;z-index:4;border:1px solid #fff4;background:#101d2b;color:#dcecf6;padding:8px 13px;border-radius:0 0 12px 12px;font-size:11px;cursor:pointer}
+.tc-ux-replay[hidden]{display:none!important}
+#tc-story .tc-story-header-right>.tc-story-skip{display:none}
+/* persistent but restrained context navigation */
+.tc-ux-context{position:fixed;left:50%;transform:translate(-50%,-18px);top:14px;z-index:2000;width:min(660px,calc(100% - 30px));opacity:0;pointer-events:none;transition:opacity .24s,transform .24s;filter:drop-shadow(0 8px 18px #0006)}
+.tc-ux-context-visible{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.tc-ux-context-inner{display:flex;align-items:center;gap:6px;min-height:52px;border-radius:100px;border:1px solid #ffffff33;background:#0b1420f5;backdrop-filter:blur(20px);padding:5px 7px 5px 19px}
+.tc-ux-context a,.tc-ux-context button{cursor:pointer;border:0;background:transparent;text-decoration:none;color:#b7c4d5;padding:9px 13px;font:700 12px/1.3 Inter,system-ui,sans-serif;border-radius:100px;white-space:nowrap}
+.tc-ux-context a:hover,.tc-ux-context button:hover,.tc-ux-context .is-active{background:#243344;color:#fff}
+.tc-ux-current{font-size:10px;color:#91a6bc;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tc-ux-read-progress{height:2px;margin:0 24px;max-width:calc(100% - 48px);background:linear-gradient(90deg,#3f83fa,#24ceb0,#ecc14c);width:var(--tc-ux-read,0%);border-radius:5px;transition:width .08s linear}
+/* guided wizard coordinates with legacy builder, never duplicates its source of truth */
+#tc-pricing-layer #tc-ux-wizard{padding-top:85px;scroll-margin-top:85px}
+#tc-pricing-layer .tc-ux-wizard-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:31px}
+#tc-pricing-layer .tc-ux-wizard-heading h2{font-size:clamp(32px,4vw,58px);letter-spacing:-.06em;line-height:1.06;color:#eef5ff;margin:11px 0}
+#tc-pricing-layer .tc-ux-wizard-heading p:last-child{color:#a9b9c9;max-width:560px;font-size:15px}
+#tc-pricing-layer .tc-ux-text-action{border:0;background:none;color:#c3f6e6;text-decoration:underline;text-underline-offset:6px;font-size:13px;font-weight:750;cursor:pointer;white-space:nowrap;padding:10px}
+#tc-pricing-layer .tc-ux-wizard-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,300px);align-items:start;gap:18px}
+#tc-pricing-layer .tc-ux-wizard-main,#tc-pricing-layer .tc-ux-wizard-aside{border:1px solid #ffffff27;background:linear-gradient(155deg,#0e1e2a,#0b1522);border-radius:22px;padding:27px;min-width:0}
+#tc-pricing-layer .tc-ux-wizard-aside{position:sticky;top:95px;background:linear-gradient(145deg,#102b2c,#101a27);border-color:#5ecdb74a}
+#tc-pricing-layer .tc-ux-stepper{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:34px}
+#tc-pricing-layer .tc-ux-step{color:#7e92a7;display:flex;align-items:center;gap:7px;font-size:11px;white-space:nowrap;border-bottom:2px solid #ffffff24;padding-bottom:13px}
+#tc-pricing-layer .tc-ux-step b{font-weight:800}.tc-ux-step.is-current{color:#d0fff0!important;border-color:#5ae5ba!important}.tc-ux-step.is-done{color:#e8eff9!important;border-color:#4a86df!important}
+#tc-pricing-layer .tc-ux-step-intro{margin-bottom:24px}
+#tc-pricing-layer .tc-ux-step-intro h3{font-size:clamp(23px,2.5vw,33px);font-weight:650;color:#f7fbff;line-height:1.15;letter-spacing:-.045em;margin:8px 0}
+#tc-pricing-layer .tc-ux-step-intro p:last-child{font-size:14px;color:#a6b8c9;line-height:1.55}
+#tc-pricing-layer .tc-ux-tiles,#tc-pricing-layer .tc-ux-plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#tc-pricing-layer .tc-ux-tile,#tc-pricing-layer .tc-ux-plan{width:100%;text-align:left;display:flex;flex-direction:column;gap:11px;min-width:0;min-height:155px;padding:20px;border:1px solid #ffffff2c;background:#0b1827;border-radius:14px;cursor:pointer;color:#ebf3ff;transition:border-color .2s,background .2s}
+#tc-pricing-layer .tc-ux-tile:hover,#tc-pricing-layer .tc-ux-plan:hover,#tc-pricing-layer .tc-ux-tile:focus-visible,#tc-pricing-layer .tc-ux-plan:focus-visible{border-color:var(--ux-accent,#99cdff);background:#152b3d}
+#tc-pricing-layer .tc-ux-tile.is-selected,#tc-pricing-layer .tc-ux-plan.is-selected{border:2px solid var(--ux-accent,#83f8d2);background:#17323b}
+#tc-pricing-layer .tc-ux-tile-top{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:10px;color:var(--ux-accent,#adc5df);letter-spacing:.08em;font-weight:800}
+#tc-pricing-layer .tc-ux-tile strong,#tc-pricing-layer .tc-ux-plan strong{font-size:20px;line-height:1.2;letter-spacing:-.035em}
+#tc-pricing-layer .tc-ux-tile>span:last-child,#tc-pricing-layer .tc-ux-plan-desc{font-size:12px;color:#b1c0d0;line-height:1.65}
+#tc-pricing-layer .tc-ux-plan-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#tc-pricing-layer .tc-ux-plan{min-height:215px;gap:10px;padding:18px}
+#tc-pricing-layer .tc-ux-plan-kicker{font-size:10px;color:var(--ux-accent,#86e7c7);letter-spacing:.06em;font-weight:750}
+#tc-pricing-layer .tc-ux-plan small{font-size:11px;color:#8da5ba;line-height:1.5}
+#tc-pricing-layer .tc-ux-plan-price{font-size:14px;color:#fff;font-weight:750;display:block;margin-top:auto}
+#tc-pricing-layer .tc-ux-extra-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#tc-pricing-layer .tc-ux-extra{min-height:97px;display:flex;align-items:start;gap:13px;padding:18px;background:#101c2a;border:1px solid #ffffff26;border-radius:15px;text-align:left;cursor:pointer;color:#f7fbff}
+#tc-pricing-layer .tc-ux-extra.is-selected{border-color:#6be3bc;background:#15342f}
+#tc-pricing-layer .tc-ux-extra-indicator{min-width:24px;width:24px;height:24px;border-radius:7px;display:grid;place-items:center;border:1px solid #ffffff4a;color:#a7ffdf;font-size:16px}
+#tc-pricing-layer .tc-ux-extra strong,#tc-pricing-layer .tc-ux-extra small{display:block}
+#tc-pricing-layer .tc-ux-extra strong{font-size:13px}
+#tc-pricing-layer .tc-ux-extra small{font-size:11px;line-height:1.55;color:#a1b5ca;margin-top:7px}
+#tc-pricing-layer .tc-ux-extra-action{margin-left:auto;color:#89ebc9;font-size:10px;font-weight:700}
+#tc-pricing-layer .tc-ux-review{border:1px solid #ffffff23;border-radius:15px;overflow:hidden}
+#tc-pricing-layer .tc-ux-review>div{display:flex;justify-content:space-between;gap:15px;padding:15px 18px;border-bottom:1px solid #ffffff18;font-size:13px}.tc-ux-review>div:last-child{border:0}.tc-ux-review>div>span{color:#9fb0c4}.tc-ux-review>div>strong{color:#eaf6ff;text-align:right}
+#tc-pricing-layer .tc-ux-helper{color:#95a9b9;font-size:12px;line-height:1.65;margin-top:19px}
+#tc-pricing-layer .tc-ux-wizard-actions{border-top:1px solid #ffffff23;margin-top:28px;padding-top:22px;display:flex;justify-content:space-between;gap:12px}
+#tc-pricing-layer .tc-ux-primary,#tc-pricing-layer .tc-ux-secondary{cursor:pointer;border-radius:999px;padding:12px 21px;font-size:13px;font-weight:800;min-height:46px;border:1px solid #ffffff3b}
+#tc-pricing-layer .tc-ux-primary{background:#e7f6ff;color:#071725}.tc-ux-secondary{background:transparent;color:#dae7f9}
+#tc-pricing-layer .tc-ux-primary:disabled,#tc-pricing-layer .tc-ux-secondary:disabled{opacity:.4;cursor:not-allowed}
+#tc-pricing-layer .tc-ux-wizard-aside .tc-ux-overline{color:#8edfc8}
+#tc-pricing-layer .tc-ux-wizard-hint,#tc-pricing-layer .tc-ux-privacy-hint{font-size:12px;line-height:1.6;color:#a8bfce;margin:12px 0 24px}
+#tc-pricing-layer .tc-ux-side-item{display:flex;flex-direction:column;gap:7px;border-bottom:1px solid #ffffff22;padding:15px 0}
+#tc-pricing-layer .tc-ux-side-item>span{font-size:12px;color:#a3b5c4}
+#tc-pricing-layer .tc-ux-side-item>strong{font-size:28px;letter-spacing:-.05em;color:#f7fbff;font-variant-numeric:tabular-nums}
+#tc-pricing-layer .tc-ux-privacy-hint{margin:22px 0 0;font-size:11px}
+.tc-ux-pricing-actions{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:24px;border:1px solid #ffffff2d;border-radius:18px;background:linear-gradient(110deg,#112634,#161b29);margin:30px auto 0;max-width:1140px}
+.tc-ux-pricing-actions>div{display:flex;flex-direction:column;gap:7px}.tc-ux-pricing-actions strong{font-size:17px;color:#ebf8ff}.tc-ux-pricing-actions span{font-size:13px;color:#adbfcb}
+.tc-ux-pricing-actions button{cursor:pointer;border:0;background:#eaf7fa;color:#091622;border-radius:99px;padding:15px 23px;font-weight:750;font-size:13px;white-space:nowrap}
+.tc-ux-form-helper{border-left:3px solid #66d7b8;padding:2px 0 2px 17px;margin-bottom:20px;display:flex;flex-direction:column;gap:5px}
+.tc-ux-form-helper strong{font-weight:700;font-size:16px}.tc-ux-form-helper span{font-size:13px;line-height:1.6;color:#b5c5d1}.tc-ux-form-tip{margin:7px 0 15px!important;font-size:12px!important;color:#9dafbf!important}
+/* Repeated motion intentionally omitted from forms, pricing, and editorial copy */
+@media(prefers-reduced-motion:no-preference){html.tc-ux-motion-ready .tc-ux-reveal:not(.is-visible){opacity:0;transform:translateY(16px)}.tc-ux-reveal{transition:opacity .6s ease,transform .6s cubic-bezier(.22,1,.36,1)}.tc-ux-reveal.is-visible{opacity:1;transform:none}}
+@media(max-width:1150px){.tc-ux-goal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tc-ux-work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tc-ux-project:last-child{grid-column:span 2}#tc-pricing-layer .tc-ux-plan-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:880px){.tc-ux-head{grid-template-columns:1fr;gap:16px}.tc-ux-trust-grid{grid-template-columns:1fr 1fr}#tc-pricing-layer .tc-ux-wizard-grid{grid-template-columns:1fr}#tc-pricing-layer .tc-ux-wizard-aside{position:relative;top:auto}#tc-ux-intro-tools .tc-ux-remember{display:none}}
+@media(max-width:680px){.tc-ux-shell{width:calc(100% - 36px)}.tc-ux-goals,.tc-ux-work,.tc-ux-trust{padding:70px 0}.tc-ux-head h2{font-size:40px}.tc-ux-head p{font-size:14px}.tc-ux-goal-grid,.tc-ux-work-grid{grid-template-columns:1fr}.tc-ux-project:last-child{grid-column:auto}.tc-ux-goal{min-height:205px;padding:22px}.tc-ux-project-art{height:195px}.tc-ux-project-body p{min-height:0}.tc-ux-trust-grid{grid-template-columns:1fr 1fr}.tc-ux-trust-grid>div{padding:17px 6px}.tc-ux-trust-grid strong{font-size:17px}.tc-ux-context{top:auto;bottom:9px;width:calc(100% - 18px)}.tc-ux-context-inner{padding:5px 8px;min-height:58px}.tc-ux-current{display:none}.tc-ux-context a,.tc-ux-context button{flex:1;text-align:center;font-size:11px;padding:11px 5px}.tc-ux-pricing-actions{flex-direction:column;align-items:stretch;text-align:left}.tc-ux-pricing-actions button{width:100%}#tc-pricing-layer .tc-ux-wizard-heading{flex-direction:column;align-items:start;gap:10px}#tc-pricing-layer .tc-ux-wizard-main,#tc-pricing-layer .tc-ux-wizard-aside{padding:18px;border-radius:17px}#tc-pricing-layer .tc-ux-step{font-size:10px;gap:5px}#tc-pricing-layer .tc-ux-step b{display:none}#tc-pricing-layer .tc-ux-tiles,#tc-pricing-layer .tc-ux-plan-grid,#tc-pricing-layer .tc-ux-extra-grid{grid-template-columns:1fr}#tc-pricing-layer .tc-ux-tile,#tc-pricing-layer .tc-ux-plan{min-height:110px}#tc-pricing-layer .tc-ux-wizard-aside{display:grid;grid-template-columns:1fr 1fr;gap:8px}#tc-pricing-layer .tc-ux-wizard-aside>.tc-ux-overline,#tc-pricing-layer .tc-ux-wizard-hint,#tc-pricing-layer .tc-ux-privacy-hint{grid-column:1/-1}#tc-pricing-layer .tc-ux-side-item{padding:5px 0 12px}#tc-pricing-layer .tc-ux-side-item strong{font-size:23px}#tc-pricing-layer .tc-ux-side-item:nth-of-type(3){grid-column:1/-1}#tc-story #tc-ux-intro-tools{gap:5px}#tc-story .tc-ux-skip{padding:9px 10px;font-size:10px}#tc-story .tc-story-header{padding-right:14px;padding-left:14px}}
+@media(max-width:400px){.tc-ux-trust-grid{grid-template-columns:1fr}#tc-pricing-layer .tc-ux-wizard-actions{gap:7px}#tc-pricing-layer .tc-ux-primary,#tc-pricing-layer .tc-ux-secondary{padding:11px 15px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){.tc-ux-goal,.tc-ux-project,.tc-ux-context,.tc-ux-reveal{transition:none!important;animation:none!important;transform:none!important;opacity:1!important}}
+
+/* Scroll chapter: same choreography, less distance to the real site. */
+#tc-story{height:300svh!important}
+@media(max-width:760px){#tc-story{height:255svh!important}}
+@media(prefers-reduced-motion:reduce){#tc-story{height:100svh!important}}
+.tc-ux-replay{position:fixed;right:16px;bottom:85px;top:auto;z-index:2001}
+/* Compact pricing tally for thumb-first mobile use. */
+#tc-ux-mobile-estimate{display:none}
+@media(max-width:680px){
+ #tc-ux-mobile-estimate.is-visible.has-selection{display:flex;align-items:center;gap:12px;position:fixed;z-index:50;bottom:calc(env(safe-area-inset-bottom) + 7px);left:10px;right:10px;padding:10px 11px;border-radius:16px;border:1px solid #a1ddc773;background:#0c2230f4;box-shadow:0 12px 30px #0008;backdrop-filter:blur(17px);font-family:Inter,system-ui,sans-serif}
+ #tc-ux-mobile-estimate>div{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+ #tc-ux-mobile-estimate span{font-size:9px;color:#a2b8c7}
+ #tc-ux-mobile-estimate strong{font-size:15px;color:#f1f8ff;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+ #tc-ux-mobile-review{border:0;border-radius:99px;min-width:90px;padding:12px 9px;background:#ddf4f7;color:#091927;font-size:12px;font-weight:800;cursor:pointer}
+ #tc-pricing-layer #tc-ux-wizard{scroll-margin-top:85px}
+}
+
+/* Replace—not duplicate—the original header navigation once contextual nav appears. */
+@media(min-width:681px){
+ .tc-ux-context{left:auto;right:clamp(16px,3.5vw,56px);top:10px;width:min(660px,calc(100% - 230px));transform:translateY(-18px)}
+ .tc-ux-context-visible{transform:translateY(0)}
+ body.tc-ux-scrolled .site-header .desktop-nav{opacity:0;visibility:hidden;pointer-events:none}
+}
+body.tc-ux-scrolled #tc-price-launch{opacity:0!important;pointer-events:none!important;transform:translateY(12px)!important}
+@media(max-width:680px){.tc-ux-context{left:9px;right:9px;top:auto;bottom:9px;width:auto;transform:translateY(18px)}.tc-ux-context-visible{transform:translateY(0)}}
+/* Anchored sections must clear the persistent main navigation. */
+#tc-ux-goals,#tc-ux-work,#tc-ux-trust{scroll-margin-top:100px}
+@media(max-width:680px){#tc-ux-goals,#tc-ux-work,#tc-ux-trust{scroll-margin-top:70px}}
+
+#tc-ux-intro-tools,#tc-ux-replay{display:none!important}
