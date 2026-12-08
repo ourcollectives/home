@@ -1,0 +1,11 @@
+:where(html[data-theme="light"]) body{background:#f7f8fb;color:#263145;}
+:where(html[data-theme="light"]) p,:where(html[data-theme="light"]) li{color:#263145;}
+:where(html[data-theme="light"]) a{color:#569981;}
+:where(html[data-theme="light"]) .notice{color:#a0926b;}
+:where(html[data-theme="light"]) .tc-v83-civic-intro{background:#ffffff;}
+:where(html[data-theme="light"]) .tc-v83-civic-intro a{color:#a05a62!important;}
+:where(html[data-theme="light"]) .tc-v83-civic-intro p{color:#46566b;}
+html[data-theme="light"]{--tc-site-bg:#ffffff;--tc-site-surface:#ffffff;--tc-site-raised:#ffffff;--tc-site-border:#c6cfdb;--tc-site-text:#263145;--tc-site-muted:#263145;}
+:where(html[data-theme="light"]) body:not(.tc-v71-pricing){background-color:#ffffff;}
+:where(html[data-theme="light"]) body[data-route="civic"] .tc-shared-nav a[data-section="civic"]{color:#a0414b!important;}
+:where(html[data-theme="light"]) body[data-route="civic"] .cv-kicker{color:#a0414b;}

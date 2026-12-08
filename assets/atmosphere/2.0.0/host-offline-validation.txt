@@ -1,0 +1,17 @@
+job {'version': '2.0.0', 'triggers': 1, 'theme': 'dark'}
+panel {'x': 18, 'y': 236, 'width': 370, 'height': 590}
+job light {'theme': 'light', 'bg': 'rgb(246, 247, 251)', 'card': 'color(srgb 1 1 1 / 0.65)', 'padding': '24px'}
+pricing {'version': '2.0.0', 'triggers': 1, 'theme': 'dark'}
+index {'version': '2.0.0', 'triggers': 1, 'theme': 'dark'}
+GENESIS {'progress': '1.000', 'height': 900}
+civic {'version': '2.0.0', 'triggers': 1, 'theme': 'dark'}
+mobile 768 {'x': 18, 'y': 360, 'width': 370, 'height': 590} {'x': 18, 'y': 962, 'width': 138.828125, 'height': 44} {'x': 553.0625, 'y': 942, 'width': 194.9375, 'height': 62}
+mobile 390 {'x': 12, 'y': 186, 'width': 366, 'height': 590} {'x': 12, 'y': 788, 'width': 138.828125, 'height': 44} {'x': 196.3125, 'y': 788, 'width': 181.6875, 'height': 44}
+mobile 320 {'x': 12, 'y': 82, 'width': 296, 'height': 418} {'x': 12, 'y': 512, 'width': 138.828125, 'height': 44} {'x': 264, 'y': 512, 'width': 44, 'height': 44}
+code {'version': '2.0.0', 'triggers': 1, 'theme': 'dark'}
+creative {'version': '2.0.0', 'triggers': 1, 'theme': 'dark'}
+nexus {'version': '2.0.0', 'triggers': 1, 'theme': 'dark'}
+products {'version': '2.0.0', 'triggers': 1, 'theme': 'dark'}
+terms {'version': '2.0.0', 'triggers': 1, 'theme': 'dark'}
+privacy {'version': '2.0.0', 'triggers': 1, 'theme': 'dark'}
+ERRORS []

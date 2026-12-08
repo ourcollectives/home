@@ -1,0 +1,30 @@
+:where(html[data-theme="light"]) body{background:#f7f8fb;color:#263145;}
+:where(html[data-theme="light"]) .top{border-bottom:1px solid #26314520;background:#f7f8fbdc;}
+:where(html[data-theme="light"]) .top nav{color:#263145;}
+:where(html[data-theme="light"]) .hero .lede{color:#263145;}
+:where(html[data-theme="light"]) .btn.secondary{background:#2631450a;color:#263145;border:1px solid #26314540;}
+:where(html[data-theme="light"]) .muted{color:#263145;}
+:where(html[data-theme="light"]) .card{background:#ffffff;border:1px solid #26314525;}
+:where(html[data-theme="light"]) .card p{color:#263145;}
+:where(html[data-theme="light"]) .notice{color:#263145;border:1px solid #26314525;}
+:where(html[data-theme="light"]) .questions{border-top:1px solid #26314528;}
+:where(html[data-theme="light"]) .questions details{border-bottom:1px solid #26314528;}
+:where(html[data-theme="light"]) .questions p{color:#263145;}
+:where(html[data-theme="light"]) .bottom{border-top:1px solid #26314528;color:#263145;}
+html[data-theme="light"]{--tc-site-bg:#f7f8fb;--tc-site-surface:#ffffff;--tc-site-raised:#ffffff;--tc-site-border:#c6cfdb;--tc-site-text:#263145;--tc-site-muted:#263145;}
+:where(html[data-theme="light"]) :is(#tc-shared-header :is(a,button):focus-visible){outline:2px solid #c6cfdb;}
+:where(html[data-theme="light"]) .tc-ecosystem-switch summary:focus-visible{outline:2px solid #c6cfdb;}
+:where(html[data-theme="light"]) .eco-logo-panel.nexus{background:#e9edf3;}
+:where(html[data-theme="light"]) .eco-work-filter button:focus-visible{outline:2px solid #c6cfdb;}
+:where(html[data-theme="light"]) .tc-division-page .eco-info-card:hover{border-color:#c6cfdb;background:#ffffff;}
+:where(html[data-theme="light"]) .eco-role-card .eco-role-icon{background:#e9edf3;color:#5873a0;border:1px solid #c6cfdb;}
+:where(html[data-theme="light"]) .tc-division-page .eco-timeline .eco-info-card{border-top:1px solid #c6cfdb;}
+:where(html[data-theme="light"]) .eco-step{color:#647da0;}
+@media(max-width:560px){:where(html[data-theme="light"]) .tc-division-page .eco-timeline .eco-info-card{border-left:1px solid #c6cfdb;}}
+:where(html[data-theme="light"]) .tc-v83-civic-intro{background:#ffffff;}
+:where(html[data-theme="light"]) .tc-v83-civic-intro a{color:#a05a62!important;}
+:where(html[data-theme="light"]) .tc-v83-civic-intro p{color:#46566b;}
+html[data-theme="light"]{--tc-site-bg:#ffffff;--tc-site-surface:#ffffff;--tc-site-raised:#ffffff;--tc-site-border:#c6cfdb;--tc-site-text:#263145;--tc-site-muted:#263145;}
+:where(html[data-theme="light"]) body:not(.tc-v71-pricing){background-color:#ffffff;}
+:where(html[data-theme="light"]) body[data-route="civic"] .tc-shared-nav a[data-section="civic"]{color:#a0414b!important;}
+:where(html[data-theme="light"]) body[data-route="civic"] .cv-kicker{color:#a0414b;}
