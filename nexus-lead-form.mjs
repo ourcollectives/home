@@ -18,9 +18,8 @@ function bindInquiry(form){
     try{
      const estimate=JSON.parse(sessionStorage.getItem('tc_inquiry_draft')||'null');
      if(estimate&&typeof estimate==='object'){
-      fields.nexus_estimate=['job','creative','care','media','project','brand']
-       .filter(key=>typeof estimate[key]==='string'&&estimate[key]!=='none')
-       .map(key=>key+': '+estimate[key].slice(0,120)).join(' · ');
+      fields.nexus_estimate=(window.tcDescribeQuote?.(estimate)||[])
+       .map(({division,name})=>division+': '+name).join(' · ');
      }
     }catch{}
    }
