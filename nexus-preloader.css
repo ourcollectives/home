@@ -1,0 +1,9 @@
+.nexus-handoff{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;background:#090c1b;color:#f6f7ff;text-align:center;pointer-events:none}
+.nexus-handoff-inner{display:grid;justify-items:center;gap:18px;padding:24px}
+.nexus-handoff-logo{display:block;width:86px;height:86px;border-radius:20px;object-fit:contain;animation:nx-handoff-enter .42s cubic-bezier(.2,.7,.2,1) both}
+.nexus-handoff-copy{font-size:15px;font-weight:700;margin:0;color:#f6f7ff}
+.nexus-handoff-track{height:3px;width:110px;border-radius:99px;background:#383d59;overflow:hidden}
+.nexus-handoff-track:after{content:"";display:block;height:100%;border-radius:99px;background:#9f8cff;animation:nx-handoff-progress .42s ease-out both}
+@keyframes nx-handoff-enter{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+@keyframes nx-handoff-progress{from{width:0}to{width:100%}}
+@media(prefers-reduced-motion:reduce){.nexus-handoff-logo,.nexus-handoff-track:after{animation:none!important}}

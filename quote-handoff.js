@@ -6,17 +6,17 @@
     "labels": {
       "foundation": "Foundation",
       "growth": "Growth",
-      "scale2": "Scale",
-      "scale3": "Scale",
-      "scale4": "Scale"
+      "scale2": "Scale · 2 staff",
+      "scale3": "Scale · 3 staff",
+      "scale4": "Scale · 4 staff"
     }
   },
   "creative": {
     "division": "Creative",
     "labels": {
-      "essential": "Essential",
-      "growth": "Growth",
-      "partner": "Partner"
+      "essential": "Essentials",
+      "growth": "Momentum",
+      "partner": "Growth Partner"
     }
   },
   "care": {
@@ -36,14 +36,14 @@
   "project": {
     "division": "Code",
     "labels": {
-      "launch899": "Landing Essential",
-      "launch1299": "Landing Signature",
-      "launch1499": "Landing Advanced",
-      "launchplus1699": "Microsite Plus",
-      "launchplus1899": "Microsite Custom",
-      "grow1999": "Website Essential",
-      "grow2999": "Website Professional",
-      "grow3999": "Website Premium",
+      "launch899": "Launch",
+      "launch1299": "Launch Signature",
+      "launch1499": "Launch Advanced",
+      "launchplus1699": "Grow",
+      "launchplus1899": "Grow Custom",
+      "grow1999": "Scale",
+      "grow2999": "Scale Professional",
+      "grow3999": "Scale Premium",
       "automate899": "Automate",
       "ecommerce2999": "E-commerce",
       "pwa4999": "PWA/MVP",
@@ -53,7 +53,7 @@
   "brand": {
     "division": "Creative",
     "labels": {
-      "logo699": "Logo Essentials",
+      "logo699": "Brand Starter",
       "brand1499": "Brand Identity",
       "brand3499": "Brand System",
       "strategy5999": "Strategy & Identity"
